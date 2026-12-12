@@ -1,0 +1,4 @@
+interface:
+  display_name: "Short-Form Sound Effects"
+  short_description: "Choose and time SFX for short videos"
+  default_prompt: "ใช้ $short-form-sound-effects เทียบเรฟและวางเสียงที่เข้ากับแอ็กชันและโทนของคลิปนี้"
